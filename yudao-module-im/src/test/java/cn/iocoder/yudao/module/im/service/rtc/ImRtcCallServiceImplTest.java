@@ -46,7 +46,7 @@ import static org.mockito.Mockito.*;
 /**
  * {@link ImRtcCallServiceImpl} 的单元测试
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public class ImRtcCallServiceImplTest extends BaseMockitoUnitTest {
 

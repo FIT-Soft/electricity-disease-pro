@@ -50,7 +50,7 @@ import static org.mockito.Mockito.*;
 /**
  * {@link ImGroupServiceImpl} 的单元测试
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public class ImGroupServiceImplTest extends BaseMockitoUnitTest {
 

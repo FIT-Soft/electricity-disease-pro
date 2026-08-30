@@ -3,7 +3,7 @@ package cn.iocoder.yudao.module.wms.enums;
 /**
  * WMS 字典类型常量
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public interface DictTypeConstants {
 

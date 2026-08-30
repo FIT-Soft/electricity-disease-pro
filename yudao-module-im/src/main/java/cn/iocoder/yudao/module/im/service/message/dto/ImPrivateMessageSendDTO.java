@@ -6,7 +6,7 @@ import lombok.Data;
 /**
  * IM 私聊消息发送 DTO
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Data
 public class ImPrivateMessageSendDTO {

@@ -14,7 +14,7 @@ import lombok.ToString;
 /**
  * FMS 现金流量表配置 DO
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @TableName("fms_cash_flow_statement_config")
 @KeySequence("fms_cash_flow_statement_config_seq")

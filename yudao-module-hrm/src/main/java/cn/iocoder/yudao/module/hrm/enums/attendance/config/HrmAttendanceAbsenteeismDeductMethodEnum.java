@@ -10,7 +10,7 @@ import java.util.Arrays;
 /**
  * HRM 考勤旷工扣款方式
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Getter
 @AllArgsConstructor

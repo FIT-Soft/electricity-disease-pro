@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * MES 销售出库单行 Mapper
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Mapper
 public interface MesWmProductSalesLineMapper extends BaseMapperX<MesWmProductSalesLineDO> {

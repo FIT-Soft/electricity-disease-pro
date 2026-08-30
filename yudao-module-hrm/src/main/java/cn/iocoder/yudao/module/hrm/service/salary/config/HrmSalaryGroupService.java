@@ -15,7 +15,7 @@ import java.util.Map;
 /**
  * HRM 薪资组 Service 接口
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public interface HrmSalaryGroupService {
 

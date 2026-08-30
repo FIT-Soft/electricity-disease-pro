@@ -20,7 +20,7 @@ import java.util.List;
 /**
  * FMS 结账方案 DO
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @TableName(value = "fms_closing", autoResultMap = true)
 @KeySequence("fms_closing_seq")

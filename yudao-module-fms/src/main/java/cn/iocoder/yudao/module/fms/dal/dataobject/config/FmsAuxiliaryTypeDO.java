@@ -14,7 +14,7 @@ import lombok.ToString;
 /**
  * FMS 辅助核算类别 DO
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @TableName("fms_auxiliary_type")
 @KeySequence("fms_auxiliary_type_seq")

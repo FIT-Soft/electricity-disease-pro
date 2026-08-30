@@ -25,7 +25,7 @@ import static org.junit.jupiter.api.Assertions.*;
 /**
  * {@link HrmRecruitPostTypeServiceImpl} 的单元测试类
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Import(HrmRecruitPostTypeServiceImpl.class)
 public class HrmRecruitPostTypeServiceImplTest extends BaseDbUnitTest {

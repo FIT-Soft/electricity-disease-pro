@@ -13,7 +13,7 @@ import java.util.Map;
 /**
  * HRM 月度工资 Service 接口
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public interface HrmSalaryMonthRecordService {
 

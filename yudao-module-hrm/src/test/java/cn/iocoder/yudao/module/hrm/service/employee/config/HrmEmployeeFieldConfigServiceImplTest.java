@@ -35,7 +35,7 @@ import static org.mockito.Mockito.when;
 /**
  * {@link HrmEmployeeFieldConfigServiceImpl} 的单元测试类
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Import(HrmEmployeeFieldConfigServiceImpl.class)
 public class HrmEmployeeFieldConfigServiceImplTest extends BaseDbUnitTest {

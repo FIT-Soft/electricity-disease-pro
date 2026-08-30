@@ -10,7 +10,7 @@ import lombok.*;
 /**
  * IM 敏感词 DO
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @TableName("im_sensitive_word")
 @KeySequence("im_sensitive_word_seq")

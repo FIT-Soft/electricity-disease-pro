@@ -27,7 +27,7 @@ import java.time.LocalDateTime;
 /**
  * HRM 员工档案 DO
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @TableName("hrm_employee")
 @KeySequence("hrm_employee_seq")

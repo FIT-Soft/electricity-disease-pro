@@ -27,7 +27,7 @@ import static org.mockito.Mockito.when;
 /**
  * {@link ImFacePackServiceImpl} 的单元测试
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public class ImFacePackServiceImplTest extends BaseMockitoUnitTest {
 

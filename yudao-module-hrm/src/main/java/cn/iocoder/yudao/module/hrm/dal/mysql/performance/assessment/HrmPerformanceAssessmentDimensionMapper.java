@@ -11,7 +11,7 @@ import java.util.List;
 /**
  * HRM 绩效员工维度 Mapper
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Mapper
 public interface HrmPerformanceAssessmentDimensionMapper

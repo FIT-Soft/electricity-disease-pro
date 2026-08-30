@@ -14,7 +14,7 @@ import java.util.List;
 /**
  * IM 私聊消息 Mapper
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Mapper
 public interface ImPrivateMessageMapper extends BaseMapperX<ImPrivateMessageDO> {

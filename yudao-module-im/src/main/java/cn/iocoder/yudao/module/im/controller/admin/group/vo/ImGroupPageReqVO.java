@@ -14,7 +14,7 @@ import static cn.iocoder.yudao.framework.common.util.date.DateUtils.FORMAT_YEAR_
 @ToString(callSuper = true)
 public class ImGroupPageReqVO extends PageParam {
 
-    @Schema(description = "群名称", example = "芋艿")
+    @Schema(description = "群名称", example = "sagaris")
     private String name;
 
     @Schema(description = "群主用户编号", example = "31460")

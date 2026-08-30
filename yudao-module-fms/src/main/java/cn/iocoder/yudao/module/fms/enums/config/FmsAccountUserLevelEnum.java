@@ -13,7 +13,7 @@ import java.util.Arrays;
  *
  * OWNER > WRITE > READ
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Getter
 @AllArgsConstructor

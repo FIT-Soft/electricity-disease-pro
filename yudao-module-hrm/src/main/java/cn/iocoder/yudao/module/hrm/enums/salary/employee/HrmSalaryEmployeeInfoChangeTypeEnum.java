@@ -10,7 +10,7 @@ import java.util.Arrays;
 /**
  * HRM 员工薪资信息变更类型枚举
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Getter
 @AllArgsConstructor

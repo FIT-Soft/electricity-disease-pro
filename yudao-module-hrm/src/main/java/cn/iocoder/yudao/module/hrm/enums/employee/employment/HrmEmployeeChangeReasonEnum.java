@@ -12,7 +12,7 @@ import java.util.Set;
 /**
  * HRM 员工异动原因枚举
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Getter
 @AllArgsConstructor

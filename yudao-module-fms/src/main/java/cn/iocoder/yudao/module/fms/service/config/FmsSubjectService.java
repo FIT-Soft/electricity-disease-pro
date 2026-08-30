@@ -14,7 +14,7 @@ import java.util.List;
 /**
  * FMS 会计科目 Service 接口
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public interface FmsSubjectService {
 

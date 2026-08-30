@@ -27,7 +27,7 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 /**
  * {@link HrmAttendanceHolidayServiceImpl} 的单元测试类
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Import(HrmAttendanceHolidayServiceImpl.class)
 public class HrmAttendanceHolidayServiceImplTest extends BaseDbUnitTest {

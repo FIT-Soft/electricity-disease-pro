@@ -21,7 +21,7 @@ import static org.mockito.Mockito.when;
 /**
  * {@link ImStatisticsManagerServiceImpl} 的单元测试
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public class ImStatisticsManagerServiceImplTest extends BaseMockitoUnitTest {
 

@@ -12,7 +12,7 @@ import java.util.Set;
 /**
  * HRM 招聘候选人状态枚举
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Getter
 @AllArgsConstructor

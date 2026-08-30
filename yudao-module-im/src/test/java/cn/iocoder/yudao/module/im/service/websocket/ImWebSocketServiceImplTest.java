@@ -30,7 +30,7 @@ import static org.mockito.Mockito.*;
 /**
  * {@link ImWebSocketServiceImpl} 的单元测试
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public class ImWebSocketServiceImplTest extends BaseMockitoUnitTest {
 

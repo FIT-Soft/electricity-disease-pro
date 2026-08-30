@@ -12,7 +12,7 @@ import java.util.List;
 /**
  * FMS 凭证导入模板 VO
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Data
 @AllArgsConstructor

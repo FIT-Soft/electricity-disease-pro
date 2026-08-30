@@ -10,7 +10,7 @@ import java.util.Arrays;
 /**
  * HRM 批量调薪方式枚举
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Getter
 @AllArgsConstructor

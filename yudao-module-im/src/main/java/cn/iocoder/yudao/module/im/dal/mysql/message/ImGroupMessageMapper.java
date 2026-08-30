@@ -18,7 +18,7 @@ import java.util.List;
 /**
  * IM 群聊消息 Mapper
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Mapper
 public interface ImGroupMessageMapper extends BaseMapperX<ImGroupMessageDO> {

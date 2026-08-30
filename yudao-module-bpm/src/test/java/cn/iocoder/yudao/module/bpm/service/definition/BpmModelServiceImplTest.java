@@ -33,7 +33,7 @@ import static org.mockito.Mockito.*;
 /**
  * {@link BpmModelServiceImpl} 的单元测试
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public class BpmModelServiceImplTest extends BaseMockitoUnitTest {
 

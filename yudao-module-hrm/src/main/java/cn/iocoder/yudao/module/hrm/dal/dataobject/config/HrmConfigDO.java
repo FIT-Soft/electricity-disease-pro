@@ -15,7 +15,7 @@ import lombok.ToString;
 /**
  * HRM 通用业务配置 DO
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @TableName("hrm_config")
 @KeySequence("hrm_config_seq")

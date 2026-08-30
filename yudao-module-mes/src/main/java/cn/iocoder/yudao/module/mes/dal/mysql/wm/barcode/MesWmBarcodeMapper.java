@@ -12,7 +12,7 @@ import java.util.Collection;
 /**
  * MES 条码清单 Mapper
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Mapper
 public interface MesWmBarcodeMapper extends BaseMapperX<MesWmBarcodeDO> {

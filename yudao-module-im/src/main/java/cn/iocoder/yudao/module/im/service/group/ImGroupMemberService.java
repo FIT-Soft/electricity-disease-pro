@@ -12,7 +12,7 @@ import java.util.Map;
 /**
  * 群成员 Service 接口
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public interface ImGroupMemberService {
 

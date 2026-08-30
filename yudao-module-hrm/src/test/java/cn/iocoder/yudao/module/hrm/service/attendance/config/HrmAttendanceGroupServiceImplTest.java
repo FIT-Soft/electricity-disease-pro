@@ -41,7 +41,7 @@ import static org.mockito.Mockito.when;
 /**
  * {@link HrmAttendanceGroupServiceImpl} 的单元测试类
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public class HrmAttendanceGroupServiceImplTest extends BaseMockitoUnitTest {
 

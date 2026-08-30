@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * WMS 库存盘点请求 DTO
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Data
 public class WmsInventoryCheckReqDTO {

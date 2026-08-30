@@ -10,7 +10,7 @@ import java.util.Arrays;
 /**
  * FMS 凭证整理方式枚举
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Getter
 @AllArgsConstructor

@@ -1,6 +1,6 @@
 /**
  * 属于 WMS 模块的 framework 封装
  *
- * @author 芋道源码
+ * @author sagaris
  */
 package cn.iocoder.yudao.module.wms.framework;

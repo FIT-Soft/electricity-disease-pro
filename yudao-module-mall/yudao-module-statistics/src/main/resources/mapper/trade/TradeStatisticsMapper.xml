@@ -4,8 +4,8 @@
 
     <select id="selectOrderCreateCountSumAndOrderPayPriceSumByTimeBetween"
             resultType="cn.iocoder.yudao.module.statistics.service.trade.bo.TradeSummaryRespBO">
-        SELECT IFNULL(SUM(order_create_count), 0) AS count,
-               IFNULL(SUM(order_pay_price), 0) AS summary
+        SELECT COALESCE(SUM(order_create_count), 0) AS count,
+               COALESCE(SUM(order_pay_price), 0) AS summary
         FROM trade_statistics
         WHERE time BETWEEN #{beginTime} AND #{endTime}
           AND deleted = FALSE

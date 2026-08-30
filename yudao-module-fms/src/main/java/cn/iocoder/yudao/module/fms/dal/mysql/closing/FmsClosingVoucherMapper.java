@@ -12,7 +12,7 @@ import java.util.List;
 /**
  * FMS 结账凭证 Mapper
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Mapper
 public interface FmsClosingVoucherMapper extends BaseMapperX<FmsClosingVoucherDO> {

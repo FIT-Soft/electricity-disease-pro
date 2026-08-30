@@ -41,7 +41,7 @@ import static cn.iocoder.yudao.module.member.enums.ErrorCodeConstants.*;
 /**
  * 会员的认证 Service 接口
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Service
 @Slf4j
@@ -161,9 +161,11 @@ public class MemberAuthServiceImpl implements MemberAuthService {
         // 插入登陆日志
         createLoginLog(user.getId(), mobile, logType, LoginResultEnum.SUCCESS);
         // 创建 Token 令牌
-        OAuth2AccessTokenRespDTO accessTokenRespDTO = oauth2TokenApi.createAccessToken(new OAuth2AccessTokenCreateReqDTO()
-                .setUserId(user.getId()).setUserType(getUserType().getValue())
-                .setClientId(OAuth2ClientConstants.CLIENT_ID_DEFAULT));
+        OAuth2AccessTokenCreateReqDTO accessTokenReq = new OAuth2AccessTokenCreateReqDTO();
+        accessTokenReq.setUserId(user.getId());
+        accessTokenReq.setUserType(getUserType().getValue());
+        accessTokenReq.setClientId(OAuth2ClientConstants.CLIENT_ID_DEFAULT);
+        OAuth2AccessTokenRespDTO accessTokenRespDTO = oauth2TokenApi.createAccessToken(accessTokenReq);
         // 构建返回结果
         return AuthConvert.INSTANCE.convert(accessTokenRespDTO, openid);
     }
@@ -245,7 +247,7 @@ public class MemberAuthServiceImpl implements MemberAuthService {
         // 情况 3：如果是修改密码场景，需要查询手机号，无需前端传递
         if (Objects.equals(reqVO.getScene(), SmsSceneEnum.MEMBER_UPDATE_PASSWORD.getScene())) {
             MemberUserDO user = userService.getUser(userId);
-            // TODO 芋艿：后续 member user 手机非强绑定，这块需要做下调整；
+            // TODO sagaris：后续 member user 手机非强绑定，这块需要做下调整；
             reqVO.setMobile(user.getMobile());
         }
 

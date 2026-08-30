@@ -15,7 +15,7 @@ import lombok.ToString;
 /**
  * HRM 招聘渠道 DO
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @TableName("hrm_recruit_channel")
 @KeySequence("hrm_recruit_channel_seq")

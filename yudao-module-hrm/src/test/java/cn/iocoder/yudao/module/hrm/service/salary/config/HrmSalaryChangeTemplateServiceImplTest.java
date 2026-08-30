@@ -26,7 +26,7 @@ import static org.mockito.Mockito.when;
 /**
  * {@link HrmSalaryChangeTemplateServiceImpl} 的单元测试类
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Import(HrmSalaryChangeTemplateServiceImpl.class)
 public class HrmSalaryChangeTemplateServiceImplTest extends BaseDbUnitTest {

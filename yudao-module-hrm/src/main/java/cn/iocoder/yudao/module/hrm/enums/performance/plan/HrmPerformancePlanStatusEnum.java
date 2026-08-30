@@ -10,7 +10,7 @@ import java.util.Arrays;
 /**
  * HRM 绩效计划状态枚举
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Getter
 @AllArgsConstructor

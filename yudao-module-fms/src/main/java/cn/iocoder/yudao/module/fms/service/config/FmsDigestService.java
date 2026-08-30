@@ -8,7 +8,7 @@ import java.util.List;
 /**
  * FMS 常用摘要 Service 接口
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public interface FmsDigestService {
 

@@ -10,7 +10,7 @@ import java.util.Arrays;
 /**
  * HRM 绩效评分方式枚举
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Getter
 @AllArgsConstructor

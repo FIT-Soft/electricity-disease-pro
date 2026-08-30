@@ -12,7 +12,7 @@ import java.util.List;
 /**
  * IM 加群申请 Service 接口
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public interface ImGroupRequestService {
 

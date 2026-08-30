@@ -6,7 +6,7 @@ import lombok.Getter;
 /**
  * HRM 考勤结果枚举
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Getter
 @AllArgsConstructor

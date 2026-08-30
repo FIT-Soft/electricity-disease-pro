@@ -1,5 +1,5 @@
 # encoding=utf8
-"""芋道系统数据库迁移工具
+"""疾电系统数据库迁移工具
 
 Author: dhb52 (https://gitee.com/dhb52)
 
@@ -414,6 +414,8 @@ class PostgreSQLConvertor(Convertor):
             return "int2"
         if type in ("datetime", "timestamp null"):
             return "timestamp"
+        if type == "time":
+            return "time"
         if type == "date":
             return "date"
         if type == "json":
@@ -439,7 +441,7 @@ class PostgreSQLConvertor(Convertor):
         def _generate_column(col):
             name = col["name"].lower()
             if name == "deleted":
-                return "deleted int2 NOT NULL DEFAULT 0"
+                return "deleted boolean NOT NULL DEFAULT FALSE"
 
             type = col["type"].lower()
             full_type = self.translate_type(type, col["size"])
@@ -500,7 +502,7 @@ CREATE TABLE {table_name} (
         return script
 
     def gen_insert(self, table_name: str) -> str:
-        """生成 insert 语句，以及根据最后的 insert id+1 生成 Sequence"""
+        """生成 insert 语句，并根据导入数据的最大 ID 生成 Sequence"""
 
         inserts = list(Convertor.inserts(table_name, self.content))
         inserts = [self.escape_insert_columns(s) for s in inserts]
@@ -519,9 +521,13 @@ BEGIN;
 {inserts_lines}
 COMMIT;
 -- @formatter:on"""
-            match = re.search(r"VALUES \((\d+),", inserts[-1])
-            if match:
-                last_id = int(match.group(1))
+            ids = [
+                int(match.group(1))
+                for insert in inserts
+                for match in re.finditer(r"\((\d+),", insert)
+            ]
+            if ids:
+                last_id = max(ids)
 
         # 生成 Sequence
         script += (
@@ -1033,7 +1039,7 @@ class HighGoConvertor(PostgreSQLConvertor):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="芋道系统数据库转换工具")
+    parser = argparse.ArgumentParser(description="疾电系统数据库转换工具")
     parser.add_argument(
         "type",
         type=str,

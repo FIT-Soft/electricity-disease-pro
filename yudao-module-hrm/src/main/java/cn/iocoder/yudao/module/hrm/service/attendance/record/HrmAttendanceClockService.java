@@ -14,7 +14,7 @@ import java.util.List;
 /**
  * HRM 考勤打卡 Service 接口
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public interface HrmAttendanceClockService {
 

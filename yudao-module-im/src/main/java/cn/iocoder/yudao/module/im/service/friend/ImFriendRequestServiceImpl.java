@@ -42,7 +42,7 @@ import static cn.iocoder.yudao.module.im.enums.ErrorCodeConstants.*;
 /**
  * IM 好友申请 Service 实现类
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Slf4j
 @Service

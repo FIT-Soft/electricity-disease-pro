@@ -9,7 +9,7 @@ import lombok.*;
 /**
  * WMS 商品品牌 DO
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @TableName("wms_item_brand")
 @KeySequence("wms_item_brand_seq")

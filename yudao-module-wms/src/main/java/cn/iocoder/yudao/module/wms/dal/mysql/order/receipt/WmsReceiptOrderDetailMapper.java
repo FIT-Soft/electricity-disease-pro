@@ -11,7 +11,7 @@ import java.util.List;
 /**
  * WMS 入库单明细 Mapper
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Mapper
 public interface WmsReceiptOrderDetailMapper extends BaseMapperX<WmsReceiptOrderDetailDO> {

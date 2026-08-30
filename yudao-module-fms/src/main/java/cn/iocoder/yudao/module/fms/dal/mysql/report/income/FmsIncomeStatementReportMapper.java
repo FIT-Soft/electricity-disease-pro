@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * FMS 利润表数据 Mapper
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Mapper
 public interface FmsIncomeStatementReportMapper extends BaseMapperX<FmsIncomeStatementReportDO> {

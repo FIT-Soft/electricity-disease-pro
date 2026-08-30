@@ -15,7 +15,7 @@ import java.util.List;
 /**
  * IM 敏感词 Mapper
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Mapper
 public interface ImSensitiveWordMapper extends BaseMapperX<ImSensitiveWordDO> {

@@ -21,7 +21,7 @@ import java.util.List;
 /**
  * HRM 薪资组 DO
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @TableName(value = "hrm_salary_group", autoResultMap = true)
 @KeySequence("hrm_salary_group_seq")

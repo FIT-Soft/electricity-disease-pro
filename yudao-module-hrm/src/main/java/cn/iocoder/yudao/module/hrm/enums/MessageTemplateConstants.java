@@ -3,7 +3,7 @@ package cn.iocoder.yudao.module.hrm.enums;
 /**
  * HRM 消息模板常量
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public interface MessageTemplateConstants {
 

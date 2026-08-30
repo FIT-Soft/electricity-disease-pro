@@ -15,7 +15,7 @@ import lombok.ToString;
 /**
  * FMS 财务参数 DO
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @TableName("fms_finance_parameter")
 @KeySequence("fms_finance_parameter_seq")

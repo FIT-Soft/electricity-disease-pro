@@ -14,7 +14,7 @@ import java.math.BigDecimal;
 /**
  * FMS 币别保存 Request VO
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Schema(description = "管理后台 - FMS 币别保存 Request VO")
 @Data

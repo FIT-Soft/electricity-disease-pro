@@ -19,7 +19,7 @@ import java.util.List;
 /**
  * FMS 凭证分录 DO
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @TableName(value = "fms_voucher_entry", autoResultMap = true)
 @KeySequence("fms_voucher_entry_seq")

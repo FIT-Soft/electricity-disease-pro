@@ -51,7 +51,7 @@ import static org.mockito.Mockito.when;
 /**
  * {@link HrmInsuranceMonthEmployeeRecordServiceImpl} 的单元测试类
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Import(HrmInsuranceMonthEmployeeRecordServiceImpl.class)
 public class HrmInsuranceMonthEmployeeRecordServiceImplTest extends BaseDbUnitTest {

@@ -14,7 +14,7 @@ import java.util.List;
 /**
  * IM 会话读位置 Mapper
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Mapper
 public interface ImConversationReadMapper extends BaseMapperX<ImConversationReadDO> {

@@ -6,7 +6,7 @@ import lombok.experimental.Accessors;
 /**
  * IM 消息已读同步通知
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Data
 @Accessors(chain = true)

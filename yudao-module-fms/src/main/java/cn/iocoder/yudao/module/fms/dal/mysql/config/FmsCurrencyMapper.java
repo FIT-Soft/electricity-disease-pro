@@ -11,7 +11,7 @@ import java.util.List;
 /**
  * FMS 币种 Mapper
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Mapper
 public interface FmsCurrencyMapper extends BaseMapperX<FmsCurrencyDO> {

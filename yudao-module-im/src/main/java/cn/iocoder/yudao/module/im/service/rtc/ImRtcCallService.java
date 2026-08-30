@@ -12,7 +12,7 @@ import java.util.List;
 /**
  * IM 实时通话 Service
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public interface ImRtcCallService {
 

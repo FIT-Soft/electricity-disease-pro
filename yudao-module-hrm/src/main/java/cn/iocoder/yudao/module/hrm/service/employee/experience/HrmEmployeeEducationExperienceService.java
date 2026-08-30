@@ -9,7 +9,7 @@ import java.util.List;
 /**
  * HRM 员工教育经历 Service 接口
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public interface HrmEmployeeEducationExperienceService {
 

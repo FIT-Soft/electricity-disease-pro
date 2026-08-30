@@ -10,7 +10,7 @@ import jakarta.validation.Validator;
 /**
  * 公众号工具类
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Slf4j
 public class MpUtils {

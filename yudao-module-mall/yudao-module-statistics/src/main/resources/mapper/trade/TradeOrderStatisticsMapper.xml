@@ -63,7 +63,7 @@
 
     <select id="selectListByPayTimeBetweenAndGroupByDay"
             resultType="cn.iocoder.yudao.module.statistics.controller.admin.trade.vo.TradeOrderTrendRespVO">
-        SELECT DATE_FORMAT(pay_time, '%Y-%m-%d') AS date,
+        SELECT TO_CHAR(pay_time, 'YYYY-MM-DD') AS date,
                COUNT(1)                          AS orderPayCount,
                SUM(pay_price)                    AS orderPayPrice
         FROM trade_order
@@ -75,7 +75,7 @@
 
     <select id="selectListByPayTimeBetweenAndGroupByMonth"
             resultType="cn.iocoder.yudao.module.statistics.controller.admin.trade.vo.TradeOrderTrendRespVO">
-        SELECT DATE_FORMAT(pay_time, '%Y-%m') AS date,
+        SELECT TO_CHAR(pay_time, 'YYYY-MM') AS date,
                COUNT(1)                       AS order_pay_count,
                SUM(pay_price)                 AS order_pay_price
         FROM trade_order
@@ -95,7 +95,7 @@
 
     <select id="selectPaySummaryByPayStatusAndPayTimeBetween"
             resultType="cn.iocoder.yudao.module.statistics.controller.admin.trade.vo.TradeOrderSummaryRespVO">
-        SELECT IFNULL(SUM(pay_price), 0) AS order_pay_price,
+        SELECT COALESCE(SUM(pay_price), 0) AS order_pay_price,
                COUNT(1)                  AS order_pay_count
         FROM trade_order
         WHERE pay_status = #{payStatus}

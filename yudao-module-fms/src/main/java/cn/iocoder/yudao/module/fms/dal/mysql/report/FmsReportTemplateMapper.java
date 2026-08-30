@@ -10,7 +10,7 @@ import java.util.List;
 /**
  * FMS 报表模板 Mapper
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Mapper
 public interface FmsReportTemplateMapper extends BaseMapperX<FmsReportTemplateDO> {

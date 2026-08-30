@@ -25,7 +25,7 @@ import static org.mockito.Mockito.verify;
 /**
  * {@link HrmEmployeePersonalNoteServiceImpl} 的单元测试类
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Import(HrmEmployeePersonalNoteServiceImpl.class)
 public class HrmEmployeePersonalNoteServiceImplTest extends BaseDbUnitTest {

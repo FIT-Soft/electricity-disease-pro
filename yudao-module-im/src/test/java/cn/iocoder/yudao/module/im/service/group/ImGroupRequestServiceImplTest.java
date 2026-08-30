@@ -36,7 +36,7 @@ import static org.mockito.Mockito.*;
 /**
  * {@link ImGroupRequestServiceImpl} 的单元测试
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public class ImGroupRequestServiceImplTest extends BaseMockitoUnitTest {
 

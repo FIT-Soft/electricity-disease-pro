@@ -3,7 +3,7 @@ package cn.iocoder.yudao.module.hrm.enums;
 /**
  * HRM 操作日志常量
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public interface LogRecordConstants {
 

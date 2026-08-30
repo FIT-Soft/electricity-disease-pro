@@ -10,7 +10,7 @@ import java.util.Arrays;
 /**
  * HRM 员工离职原因枚举
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Getter
 @AllArgsConstructor

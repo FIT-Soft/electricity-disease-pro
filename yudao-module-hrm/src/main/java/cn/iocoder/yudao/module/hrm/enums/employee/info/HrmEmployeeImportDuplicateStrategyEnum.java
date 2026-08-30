@@ -10,7 +10,7 @@ import java.util.Arrays;
 /**
  * HRM 员工导入重复数据处理策略枚举
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Getter
 @AllArgsConstructor

@@ -18,7 +18,7 @@ import java.util.List;
 /**
  * FMS 辅助核算组合 DO
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @TableName(value = "fms_assist_combination", autoResultMap = true)
 @KeySequence("fms_assist_combination_seq")

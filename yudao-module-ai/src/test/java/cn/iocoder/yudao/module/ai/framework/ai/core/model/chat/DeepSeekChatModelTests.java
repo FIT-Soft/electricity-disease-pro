@@ -22,7 +22,7 @@ import static cn.iocoder.yudao.module.ai.util.AiUtils.validateApiKey;
 /**
  * {@link DeepSeekChatModel} 集成测试
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public class DeepSeekChatModelTests {
 

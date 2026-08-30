@@ -11,7 +11,7 @@ import java.util.List;
 /**
  * CRM 负责人变更记录 Service 接口
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public interface CrmOwnerRecordService {
 

@@ -18,7 +18,7 @@ import java.time.LocalDateTime;
 /**
  * HRM 考勤节假日 DO
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @TableName("hrm_attendance_holiday")
 @KeySequence("hrm_attendance_holiday_seq")

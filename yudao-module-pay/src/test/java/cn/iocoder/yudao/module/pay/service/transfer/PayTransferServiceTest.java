@@ -22,7 +22,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 /**
  * {@link PayTransferServiceImpl} 的单元测试类
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Import({PayTransferServiceImpl.class, PayNoRedisDAO.class})
 public class PayTransferServiceTest extends BaseDbAndRedisUnitTest {

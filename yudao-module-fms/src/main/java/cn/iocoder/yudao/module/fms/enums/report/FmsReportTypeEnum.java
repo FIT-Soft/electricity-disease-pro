@@ -10,7 +10,7 @@ import java.util.Arrays;
 /**
  * FMS 财务报表类型枚举
  *
- * @author 芋道源码
+ * @author sagaris
  */
 @Getter
 @AllArgsConstructor

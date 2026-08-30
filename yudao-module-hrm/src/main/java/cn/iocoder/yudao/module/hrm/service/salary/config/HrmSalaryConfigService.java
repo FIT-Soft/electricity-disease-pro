@@ -7,7 +7,7 @@ import cn.iocoder.yudao.module.hrm.dal.dataobject.salary.config.HrmSalaryConfigD
 /**
  * HRM 计薪配置 Service 接口
  *
- * @author 芋道源码
+ * @author sagaris
  */
 public interface HrmSalaryConfigService {
 
